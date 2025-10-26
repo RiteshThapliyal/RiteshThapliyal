@@ -1,23 +1,29 @@
 <h1 align="center">Hi 👋, I'm Ritesh Thapliyal</h1>
-<h3 align="center">Code for a Vision</h3>
+<h3 align="center">### Code for a Vision ✨</h3>
 
 <img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/694ae92caaec0a703876dfa214a53578f370722c362904679fc7c035778aab54/68747470733a2f2f696d67322e647265616d6965732e64652f696d672f31382f622f393864786868336c7471772e676966">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=riteshthapliyal&label=Profile%20views&color=0e75b6&style=flat" alt="riteshthapliyal" /> </p>
 
-- 🌱 I’m currently learning: **SpringBoot**
+## 🚀 About Me
 
-- 👨‍💻 All of my projects are available at: (Update Soon)
+- 🎓 I’m currently pursuing **Computer Science Engineering**
+  
+- 🌱 Currently learning **Spring Boot** and exploring backend development
+  
+- 💬 Ask me about **DSA, Java, and Backend Frameworks**
+  
+- 📫 How to reach me: [riteshthapliyal@gmail.com]
+  
+- ⚡ Fun fact: *I think I’m very analytical*
 
-- 📝 I regularly write articles on: (Update Soon)
+## 🧠 Projects & Experience
 
-- 💬 Ask me about: **DSA**
-
-- 📫 How to reach me: **riteshthapliyal07@gmail.com**
-
-- 📄 Know about my experience: (Update Soon)
-
-- ⚡ Fun fact: **I think i am very Analytical**
+- 🧩 All my projects are available at: *Coming soon — building something exciting!*
+  
+- 📝 Articles: *Will start publishing soon on Medium/Hashnode.*
+  
+- 💼 Experience: *Currently working on expanding my Spring Boot expertise.*
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
