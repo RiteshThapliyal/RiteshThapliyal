@@ -1,42 +1,247 @@
-<h1 align="center">Hi 👋, I'm Ritesh Thapliyal</h1>
-<h3 align="center">### Code for a Vision ✨</h3>
+<h1 align="center">I'm Ritesh Thapliyal</h1>
 
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/694ae92caaec0a703876dfa214a53578f370722c362904679fc7c035778aab54/68747470733a2f2f696d67322e647265616d6965732e64652f696d672f31382f622f393864786868336c7471772e676966">
+<h3 align="center">
+Backend Engineer | Java | Spring Boot | Spring Security
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=riteshthapliyal&label=Profile%20views&color=0e75b6&style=flat" alt="riteshthapliyal" /> </p>
-
-## 🚀 About Me
-
-- 🎓 I’m currently pursuing **Computer Science Engineering**
-  
-- 🌱 Currently learning **Spring Boot** and exploring backend development
-  
-- 💬 Ask me about **DSA, Java, and Backend Frameworks**
-  
-- 📫 How to reach me: [riteshthapliyal@gmail.com]
-  
-- ⚡ Fun fact: *I think I’m very analytical*
-
-## 🧠 Projects & Experience
-
-- 🧩 All my projects are available at: *Coming soon — building something exciting!*
-  
-- 📝 Articles: *Will start publishing soon on Medium/Hashnode.*
-  
-- 💼 Experience: *Currently working on expanding my Spring Boot expertise.*
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/riteshthapliyal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="riteshthapliyal" height="30" width="40" /></a>
-<a href="https://instagram.com/r.itesh09" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="r.itesh09" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/riteshthapliyal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="riteshthapliyal" height="30" width="40" /></a>
+<p align="center">
+I build secure, scalable, and production-ready backend systems using Java and the Spring ecosystem.
+My interests include RESTful API development, authentication & authorization, database design,
+cloud deployment, and software architecture.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=riteshthapliyal&show_icons=true&locale=en&layout=compact" alt="riteshthapliyal" /></p>
+# 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=riteshthapliyal&show_icons=true&locale=en" alt="riteshthapliyal" /></p>
+- 🎓 B.Tech in Computer Science & Artificial Intelligence
+- 💼 Backend Engineer with hands-on experience delivering production backend systems for travel platforms
+- 🚀 Developed and deployed secure backend applications using Spring Boot and PostgreSQL
+- 🔐 Experienced in Spring Security, JWT Authentication, Hibernate, Docker, Cloudinary, and RESTful API development
+- 📄 Co-authored a published research paper on AI-assisted software development
+- 🌱 Continuously improving backend engineering, Data Structures & Algorithms, and System Design
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=riteshthapliyal&" alt="riteshthapliyal" /></p>
+---
+
+# 🛠 Tech Stack
+
+## Languages
+
+- Java
+- SQL
+- HTML
+- CSS
+- JavaScript
+
+## Backend
+
+- Spring Boot
+- Spring Framework
+- Spring Security
+- Spring Data JPA
+- Hibernate
+- RESTful APIs
+- JWT Authentication
+
+## Databases
+
+- PostgreSQL
+- MySQL
+
+## Tools
+
+- Git
+- GitHub
+- Docker
+- Maven
+- Postman
+- Swagger 
+- IntelliJ IDEA
+
+## Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
+
+---
+
+# 💼 Professional Experience
+
+## Backend Developer (Freelance)
+
+**June 2026 – August 2026**
+
+Worked with clients to build and deploy production-ready backend systems for live travel booking platforms.
+
+### Key Highlights
+
+- Developed **20+ production REST APIs**
+- Designed scalable backend architecture using Spring Boot
+- Implemented authentication and authorization using Spring Security & JWT
+- Integrated Cloudinary for secure media management
+- Designed relational database schemas using PostgreSQL
+- Deployed Dockerized applications on Render
+- Used Neon PostgreSQL in production
+- Collaborated closely with frontend developers during API integration
+
+### Client Projects
+
+### 🌐 HimYatraa
+
+Production travel booking platform.
+
+**Tech Stack**
+
+- Java
+- Spring Boot
+- Spring Security
+- JWT
+- Hibernate
+- PostgreSQL
+- Cloudinary
+- Docker
+- Render
+
+**Live Website**
+
+https://himyatraa.com
+
+---
+
+### 🌐 Valley Of Flowers Camp
+
+Production backend for a travel booking platform.
+
+**Tech Stack**
+
+- Java
+- Spring Boot
+- Spring Security
+- PostgreSQL
+- Hibernate
+- Cloudinary
+- Docker
+- Render
+
+**Live Website**
+
+https://valleyofflowerscamp.in
+
+---
+
+# 🚀 Featured Projects
+
+## 🏋️ Fitness Tracking Management System
+
+Production-ready backend application for fitness tracking and workout management.
+
+### Highlights
+
+- Spring Boot
+- Spring Security
+- JWT Authentication
+- PostgreSQL
+- Docker
+- Swagger
+- Role-Based Authorization
+- 15+ REST APIs
+
+🔗 Repository
+
+https://github.com/RiteshThapliyal/Fitness-Tracker-Backend-Application
+
+---
+
+## 🛒 Multi-Vendor E-Commerce Backend
+
+Scalable backend architecture supporting administrators, sellers, and customers.
+
+### Features
+
+- Authentication
+- Role-Based Access Control
+- Product Management
+- Order Processing
+- Seller Dashboard
+- Customer Dashboard
+- RESTful APIs
+- PostgreSQL
+
+🔗 Repository
+
+https://github.com/RiteshThapliyal/MultiVendor-Ecommerce
+
+---
+
+# 📖 Research Publication
+
+## The Illusion of Intelligent Coding: Unmasking Why AI Fails to Generate Code Across All Domains
+
+Published in the **International Journal of Research Publication and Reviews (IJRPR).**
+
+The research analyzes the limitations of AI-assisted code generation, covering architectural inconsistencies, logical reasoning limitations, context retention, and software reliability.
+
+📄 Read Publication
+
+https://ijrpr.com/uploads/V6ISSUE12/IJRPR57341.pdf
+
+---
+
+# 🎓 Certifications
+
+### Data Structures and Algorithms using Java
+
+**NPTEL | IIT Kharagpur**
+
+Successfully completed the NPTEL certification focused on Data Structures and Algorithms using Java, covering algorithm analysis, time and space complexity, recursion, searching, sorting, stacks, queues, linked lists, trees, graphs, hashing, and efficient problem-solving techniques.
+
+---
+
+### Java Programming Fundamentals
+
+**IBM SkillsBuild**
+
+Completed Java Programming Fundamentals covering object-oriented programming, collections, exception handling, and Java application development fundamentals.
+
+---
+
+# 📈 Current Focus
+
+Currently focused on strengthening expertise in:
+
+- Scalable Backend Architecture
+- Spring Security Internals
+- System Design
+- Data Structures & Algorithms
+- Cloud-Native Backend Development
+- Microservices
+
+---
+
+# 🤝 Connect With Me
+
+📧 Email
+
+**riteshthapliyal07@gmail.com**
+
+💼 LinkedIn
+
+https://linkedin.com/in/riteshthapliyal
+
+💻 GitHub
+
+https://github.com/RiteshThapliyal
+
+🌐 Portfolio / Resume
+
+Coming Soon
+
+---
+
+<p align="center">
+Thanks for visiting my profile! 🚀
+</p>
